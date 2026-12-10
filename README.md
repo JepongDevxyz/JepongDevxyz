@@ -20,7 +20,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=00ff9d&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00ff9d&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -63,7 +63,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=00d4ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00d4ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -86,7 +86,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=9d00ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=9d00ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -107,7 +107,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=ff6600&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=ff6600&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -132,7 +132,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=00ff9d&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00ff9d&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -161,7 +161,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=00d4ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00d4ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -210,7 +210,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=ff6600&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=ff6600&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -265,7 +265,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=00ff9d&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00ff9d&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
@@ -298,7 +298,7 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rectangles&color=9d00ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=9d00ff&height=4&section=header&reversal=false&text=&fontSize=0&animation=flashing" width="100%" />
 </div>
 
 <br>
